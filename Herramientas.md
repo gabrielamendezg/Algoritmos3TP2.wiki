@@ -6,9 +6,11 @@
 
 **IDE (Entorno de desarrollo integrado):** Su uso es opcional y cada integrante del grupo puede utilizar uno distinto o incluso el editor de texto que más le guste. Lo importante es que el repositorio de las entregas no contenga ningún archivo de ningún IDE y que la construcción y ejecución de la aplicación sea totalmente independiente del entorno de desarrollo. Algunos de los IDEs más populares son:
 
--Eclipse
--IntelliJ
--Netbeans
+- Eclipse
+
+- IntelliJ
+
+- Netbeans
 
 **Herramienta de construcción:** Se deberán incluir todos los archivos XML necesarios para la compilación y construcción automatizada de la aplicación. El informe deberá contener instrucciones acerca de los comandos necesarios (preferentemente también en el archivo README.md del repositorio). Puede utilizarse Apache Ant con Ivy o Maven.
 
@@ -18,6 +20,8 @@
 
 **Herramienta de integración contínua:** Deberá estar configurada de manera tal que cada commit dispare la compilación, construcción y ejecución de las pruebas unitarias automáticamente. Algunas de las más populares son:
 
--Travis-CI (Nosotros usaremos Travis)
--Jenkins
--Circle-CI
+- Travis-CI (Nosotros usaremos Travis)
+
+- Jenkins
+
+- Circle-CI
