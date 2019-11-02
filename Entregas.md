@@ -1,5 +1,3 @@
-# Entregables Para cada entrega se deberá subir lo siguiente al repositorio:
-
 Tiempo total de desarrollo del trabajo práctico: 4 semanas + 2 pre entregas
 
 ## **Código fuente de la aplicación completa**
