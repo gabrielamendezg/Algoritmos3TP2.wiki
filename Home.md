@@ -46,10 +46,8 @@ Desarrollar una aplicación de manera grupal aplicando todos los conceptos visto
 # 2. Consigna general
 Desarrollar la aplicación completa, incluyendo el modelo de clases e interfaz gráfica. La aplicación deberá ser acompañada por pruebas unitarias e integrales y documentación de diseño. 
 
-4. Interfaz gráfica
 
-La interacción entre el usuarios y la aplicación deberá ser mediante una interfaz gráfica intuitiva. Consistirá en una aplicación de escritorio utilizando JavaFX y se pondrá mucho énfasis y se evaluará como parte de la consigna su usabilidad.
-5. Herramientas
+## 5. Herramientas
 JDK (Java Development Kit): Versión 1.7 o superior que incluya JavaFX.
 JUnit: Framework de pruebas unitarias para Java.
 IDE (Entorno de desarrollo integrado): Su uso es opcional y cada integrante del grupo puede utilizar uno distinto o incluso el editor de texto que más le guste. Lo importante es que el repositorio de las entregas no contenga ningún archivo de ningún IDE y que la construcción y ejecución de la aplicación sea totalmente independiente del entorno de desarrollo. Algunos de los IDEs más populares son:
