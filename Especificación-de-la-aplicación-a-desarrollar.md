@@ -38,6 +38,7 @@ _Comportamiento_
 
         
 **Jinete**
+
 - Costo: 3
 Atributos
 - Vida: 100
@@ -49,8 +50,8 @@ _Comportamiento_
 
 
 **Curandero**
-Costo
-2
+
+- Costo: 2
 Atributos
 - Vida: 75
 - Curación: 15
@@ -59,8 +60,7 @@ _Comportamiento_
 
 
 **Catapulta**
-Costo
-5
+- Costo: 5
 Atributos
 - Vida: 50
 - Daño cuerpo a cuerpo: 0
