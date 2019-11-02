@@ -37,43 +37,46 @@ _Comportamiento_
 - Si hay más de 3 Soldados contiguos (en cualquier dirección) se comportan como un Batallón y PUEDEN moverse los 3 al mismo tiempo en el mismo turno. [Esto significa que cada uno de los soldados se va a mover en la dirección solicitada. En caso que uno no pueda moverse al casillero, únicamente ese Soldado se quedará quieto, y los demás si se moverán]
 
         
-Jinete
+**Jinete**
 - Costo: 3
 Atributos
 - Vida: 100
 - Daño cuerpo a cuerpo: 5
 - Daño a distancia: 15
-Comportamiento
+_Comportamiento_
 - Si hay al menos un Soldado de Infantería aliado cerca o no hay ningún enemigo cerca, su arma de ataque es un Arco y Flecha y únicamente puede atacar a enemigos en distancia media..
 - Si no hay ningún aliado cercano y hay enemigos cercanos , su arma de ataque es una Espada y únicamente puede atacar a enemigos en distancia corta.
 
 
-Curandero
+**Curandero**
 Costo
 2
 Atributos
 - Vida: 75
 - Curación: 15
-Comportamiento
+_Comportamiento_
 - Puede curar a una unidad Aliada (menos a la Catapulta) en una distancia cercana.
 
 
-Catapulta
+**Catapulta**
 Costo
 5
 Atributos
 - Vida: 50
 - Daño cuerpo a cuerpo: 0
 - Daño a distancia: 20
-Comportamiento
+_Comportamiento_
 - No puede moverse en toda la partida.
 - Ataca en una distancia lejana únicamente. [Puede dañar tanto a Enemigos como Aliados]
 - Causa daño a la primera unidad enemiga alcanzada, y a todas las unidades directamente contiguas, y si a su vez la segunda unidad tiene otra unidad contigua, también causa el mismo daño (y así sucesivamente)
 
-3.2. Flujo del programa
-Fase inicial (una por cada jugador): Cada jugador selecciona su nombre y posiciona en su lado del tablero las entidades que desee y dura hasta que lo anuncia el jugador.
-Fase de juego: Cuando ambos jugadores finalizaron su Fase inicial, se inicia ésta fase, la cual dura hasta que alguno de los jugadores gana. Consta de un turno por vez por usuario. El usuario que inicia es seleccionado de manera aleatoria.
-3.3. Distancias
-Distancia Cercana: consta de una distancia de 1 a 2 casilleros (en cualquier dirección)
-Distancia Media: consta de una distancia de 3 a 5 (en cualquier dirección)
-Distancia Lejana: consta de una distancia de 6 a Infinito (en cualquier dirección)
+## 3.2. Flujo del programa
+### Fase inicial (una por cada jugador): 
+Cada jugador selecciona su nombre y posiciona en su lado del tablero las entidades que desee y dura hasta que lo anuncia el jugador.
+### Fase de juego: 
+Cuando ambos jugadores finalizaron su Fase inicial, se inicia ésta fase, la cual dura hasta que alguno de los jugadores gana. Consta de un turno por vez por usuario. El usuario que inicia es seleccionado de manera aleatoria.
+
+## 3.3. Distancias
+**Distancia Cercana:** consta de una distancia de 1 a 2 casilleros (en cualquier dirección)
+**Distancia Media:** consta de una distancia de 3 a 5 (en cualquier dirección)
+**Distancia Lejana:** consta de una distancia de 6 a Infinito (en cualquier dirección)
